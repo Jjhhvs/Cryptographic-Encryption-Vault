@@ -1,0 +1,5 @@
+quarter,department,budget_usd,spent_usd,status
+Q1,Engineering,120000,114500,Approved
+Q2,Security,95000,91200,Approved
+Q3,Infrastructure,140000,136800,Reviewed
+Q4,Compliance,80000,77400,Finalized

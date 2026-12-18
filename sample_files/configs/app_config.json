@@ -1,0 +1,7 @@
+{
+  "service_name": "internal-audit-portal",
+  "environment": "staging",
+  "tls_required": true,
+  "max_retry_attempts": 3,
+  "allowed_regions": ["us-east-1", "eu-central-1"]
+}

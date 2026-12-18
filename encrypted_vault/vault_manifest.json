@@ -1,0 +1,51 @@
+{
+  "vault_version": 1,
+  "algorithm": "AES-256-GCM",
+  "kdf": "Scrypt",
+  "key_mode": "passphrase",
+  "key_id": null,
+  "created_at": "2026-12-18T08:52:21.476077+00:00",
+  "directories": [
+    "configs",
+    "documents",
+    "empty_subfolder",
+    "reports"
+  ],
+  "files": [
+    {
+      "relative_path": "welcome.txt",
+      "encrypted_relative_path": "welcome.txt.vault",
+      "original_size": 276,
+      "encrypted_size": 328,
+      "ciphertext_sha256": "dd6ca83f876a8a1c8a77d935d8fe3acd0b124b2197aa4a2c3b5bd9168b74ce54"
+    },
+    {
+      "relative_path": "configs/app_config.json",
+      "encrypted_relative_path": "configs/app_config.json.vault",
+      "original_size": 177,
+      "encrypted_size": 229,
+      "ciphertext_sha256": "a3e7cf2a3a156caf668876623b9ad8a16ee2f343fbba9c5fa388024dadb3dcd2"
+    },
+    {
+      "relative_path": "documents/notes.txt",
+      "encrypted_relative_path": "documents/notes.txt.vault",
+      "original_size": 246,
+      "encrypted_size": 298,
+      "ciphertext_sha256": "86942b646bb2b7ac5fcdf49d3452825b25b8039ec4a2487a717ff724504dfd83"
+    },
+    {
+      "relative_path": "documents/project_overview.md",
+      "encrypted_relative_path": "documents/project_overview.md.vault",
+      "original_size": 333,
+      "encrypted_size": 385,
+      "ciphertext_sha256": "169082f9b35f24bb5ca269b207353fe8089f825d27d6f169c56701ff04b20371"
+    },
+    {
+      "relative_path": "reports/q4_summary.csv",
+      "encrypted_relative_path": "reports/q4_summary.csv.vault",
+      "original_size": 195,
+      "encrypted_size": 247,
+      "ciphertext_sha256": "40165817f57cc68c88a5a7da70fce0efa95fcb42e0c7c7fc726ff5693cb66482"
+    }
+  ]
+}

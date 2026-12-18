@@ -1,0 +1,5 @@
+Confidential Engineering Notes
+------------------------------
+1. Never store master passphrases in plaintext.
+2. Always verify GCM authentication tags before writing restored files.
+3. Keep offline recovery codes in a physically secure location.

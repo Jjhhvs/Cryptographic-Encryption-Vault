@@ -1,0 +1,6 @@
+2026-12-18 14:16:55 | INFO     | cryptographic_vault | Cryptographic Encryption Vault CLI started.
+2026-12-18 14:22:20 | INFO     | cryptographic_vault | Scanned directory 'C:\Users\Soumi ghosh\Desktop\Port_Status_Checker\Cryptographic-Encryption-Vault\sample_files': 5 files, 4 subfolders, 0 skipped entries.
+2026-12-18 14:22:21 | INFO     | cryptographic_vault | Directory encryption completed: 'C:\Users\Soumi ghosh\Desktop\Port_Status_Checker\Cryptographic-Encryption-Vault\sample_files' -> 'C:\Users\Soumi ghosh\Desktop\Port_Status_Checker\Cryptographic-Encryption-Vault\encrypted_vault' (5 files, 4 folders).
+2026-12-18 14:25:06 | INFO     | cryptographic_vault | Integrity check on 'C:\Users\Soumi ghosh\Desktop\Port_Status_Checker\Cryptographic-Encryption-Vault\encrypted_vault': checked=5, valid=5, corrupted=0, missing=0.
+2026-12-18 14:26:32 | INFO     | cryptographic_vault | Integrity check on 'C:\Users\Soumi ghosh\Desktop\Port_Status_Checker\Cryptographic-Encryption-Vault\encrypted_vault': checked=5, valid=5, corrupted=0, missing=0.
+2026-12-18 14:27:17 | INFO     | cryptographic_vault | Cryptographic Encryption Vault CLI exited.

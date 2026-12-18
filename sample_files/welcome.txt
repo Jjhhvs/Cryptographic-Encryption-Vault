@@ -1,0 +1,5 @@
+Welcome to the Cryptographic Encryption Vault sample dataset.
+
+This directory contains multiple file types and nested subfolders used to
+demonstrate recursive directory scanning, AES-256-GCM authenticated encryption,
+Scrypt key derivation, and lossless directory restoration.
